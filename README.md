@@ -2,6 +2,8 @@
 
 A responsive, zero-dependency medical inventory manager built with plain **HTML**, **CSS**, and **JavaScript** using `localStorage` for client-side persistence.
 
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/Premsai2007/medstock-manager)
+
 ## Features
 - **Inventory Catalog** — Live search (item name or batch code), quick filter chips, category/stock/expiry filters, FEFO sorting, interactive charts, row density toggle, batch copy, inline adjustments (with expired-batch issuing blocked), and a slide-over Batch Inspector drawer.
 - **Add / Update Stock Entry** — Guided 3-step validated form with duplicate batch code protection, edit pre-fill, and live status preview.
